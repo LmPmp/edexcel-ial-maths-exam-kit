@@ -1,0 +1,797 @@
+\documentclass{exam}
+\usepackage[top=1cm, bottom=3cm, outer=3.2cm, inner=2cm, heightrounded, marginparwidth=1cm, marginparsep=0.9cm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary {datavisualization.formats.functions}
+\usepackage{marginnote}
+\usepackage{amsmath}
+\usepackage{float}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{color}
+\usepackage{pgfplots}
+\usepackage{pgfplotstable}
+\pgfplotsset{compat=1.7}
+\usetikzlibrary{calc}
+\usetikzlibrary{tikzmark}
+\colorfillwithlines
+\colorlet{FillWithLinesColor}{gray}
+\usepgfplotslibrary{fillbetween} 
+\pgfplotsset{compat=1.17}
+
+\newcommand{\ffrac}[2]{\ensuremath{\frac{\displaystyle #1}{\displaystyle #2}}}
+
+\begin{document}
+\pagestyle{empty}
+
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+
+\begin{enumerate}[font=\bfseries]
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 1 %%%%%%%%
+
+\item 
+    The first 3 terms in ascending powers of $x$ of the binomial expansion of $(1+ax)^{15}$ are 
+    \[ 1, -3x, bx^2 \] 
+    where $a$ and $b$ are constants.
+    \newline
+    \begin{enumerate}
+        \item Find, in simplest form
+        \begin{enumerate}
+            \item the value of $a$
+            \item the value of $b$
+        \end{enumerate}
+        \begin{flushright} {\textbf{(3)}} \end{flushright}
+        \[ g(x) = \left( 1 + \frac{2}{x} \right)(1 + ax)^{15} \]
+        \item Find the value of the coefficient of $x$ in the expansion of $g(x)$
+        \begin{flushright} {\textbf{(3)}} \end{flushright}
+    \end{enumerate}
+\end{enumerate}
+\fillwithlines{25\linefillheight} 
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 1 %%%%%%%%
+
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+    \node[anchor=south east, draw, minimum width=0.7cm, minimum height=1cm, 
+          rounded corners=2pt, outer sep=0pt, line width=0.3pt] 
+          (box) at ($(current page.south east) + (-2cm,1.5cm)$) {};
+    
+    \node[anchor=east] at ($(box.west) + (-0.3cm, -0.3cm)$) {\textbf{(Total 6 marks)}};
+    
+    \node[anchor=south] at (box.north) {\textbf{Q1}};
+
+    \draw [line width=1pt, black]
+        ($(current page.south west) + (1.5cm, 1.6cm)$) -- ($(box.south west) + (0,0)$);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 2 %%%%%%%%
+
+\begin{enumerate}[resume, font = \bfseries]
+\item A geometric sequence is given by $1, -3x, 9x^2, -27x^3, ... $.
+\newline
+\begin{enumerate}
+    \item Given that the infinite sum of the series converges, find the range of possible values for $x$. \begin{flushright} {\textbf{(2)}} \end{flushright}
+    \item Furthermore, given the infinite sum,
+        \[ S_{\infty} = 1 - 3x + 9x^2 - 27x^3 + ... = 106, \]
+    find the value of $x$.
+    \begin{flushright} {\textbf{(3)}} \end{flushright}
+\end{enumerate}
+\fillwithlines{29\linefillheight}
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 2 %%%%%%%%
+
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+
+    \node[anchor=south east, draw, minimum width=0.7cm, minimum height=1cm, 
+          rounded corners=2pt, outer sep=0pt, line width=0.3pt] 
+          (box) at ($(current page.south east) + (-2cm,1.5cm)$) {};
+    
+    \node[anchor=east] at ($(box.west) + (-0.3cm, -0.3cm)$) {\textbf{(Total 5 marks)}};
+    
+    \node[anchor=south] at (box.north) {\textbf{Q2}};
+
+    \draw [line width=1pt, black]
+        ($(current page.south west) + (1.5cm, 1.6cm)$) -- ($(box.south west) + (0,0)$);
+    
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 3 %%%%%%%%
+
+\begin{enumerate}[resume, font = \bfseries]
+\item 
+    \begin{figure}[h] % 'h' for 'here'
+        \centering % Centers the image
+        \includegraphics[width=0.6\textwidth]{Q3 Graph.png} % Adjusts the width to 60% of the text width
+        \caption{} % Optional caption
+        \label{fig:q3graph} % Optional label for referencing
+    \end{figure}
+    Figure 1 shows the graph of $y = 2 + (\log_{10} x)^2$, with the area bounded by the curve and the $x$-axis between the points $x = 3$ and $x = 6$ shown shaded.
+    \begin{enumerate}
+        \item Using the Trapezium Rule with 6 strips, find an approximation for the shaded area. \begin{flushright} {\textbf{(4)}} \end{flushright}
+        \item State, with reason, whether your answer to part (a) is an over- or underestimate for the true area. \begin{flushright} {\textbf{(1)}} \end{flushright}
+        \item Explain how the Trapezium Rule could be used to find a more accurate result for the area. \begin{flushright} {\textbf{(1)}} \end{flushright}
+        Using your answer to part (a), and showing clear working, evaluate
+        \item \[ \int_3^6  (\log_{10}(x))^2 \quad \text{d}x \] \begin{flushright} {\textbf{(2)}} \end{flushright}
+        \item \[ \int_3^6 8 + (\log_{10}(x^2))^2 \quad \text{d}x \] \begin{flushright} {\textbf{(3)}} \end{flushright}
+    \end{enumerate}
+\end{enumerate}
+\fillwithlines{8\linefillheight}
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 3 %%%%%%%%
+
+%%%%%%%% Blank lined page %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank lined page %%%%%%%%
+
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+
+    \node[anchor=south east, draw, minimum width=0.7cm, minimum height=1cm, 
+          rounded corners=2pt, outer sep=0pt, line width=0.3pt] 
+          (box) at ($(current page.south east) + (-2cm,1.5cm)$) {};
+    
+    \node[anchor=east] at ($(box.west) + (-0.3cm, -0.3cm)$) {\textbf{(Total 11 marks)}};
+    
+    \node[anchor=south] at (box.north) {\textbf{Q3}};
+
+    \draw [line width=1pt, black]
+        ($(current page.south west) + (1.5cm, 1.6cm)$) -- ($(box.south west) + (0,0)$);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 4 %%%%%%%%
+
+\begin{enumerate}[resume, font = \bfseries]
+\item 
+    $f(x) = ax^3 - 11x^2 + bx + 4$, where $a$ and $b$ are constants.\\ \\
+    When $f(x)$ is divided by $(x-3)$ the remainder is 55. \\
+    When $f(x)$ is divided by $(x+1)$ the remainder is -9. \\
+    \begin{enumerate}
+        \item Find the value of $a$ and the value of $b$. 
+        \begin{flushright} \textbf{(5)} \end{flushright} 
+        Given that $(3x+2)$ is a factor of $f(x)$, \\
+        \item factorise $f(x)$ completely.
+        \begin{flushright} \textbf{(4)} \end{flushright}
+    \end{enumerate}
+\end{enumerate}
+\fillwithlines{27\linefillheight}
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 4 %%%%%%%%
+
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+
+    \node[anchor=south east, draw, minimum width=0.7cm, minimum height=1cm, 
+          rounded corners=2pt, outer sep=0pt, line width=0.3pt] 
+          (box) at ($(current page.south east) + (-2cm,1.5cm)$) {};
+    
+    \node[anchor=east] at ($(box.west) + (-0.3cm, -0.3cm)$) {\textbf{(Total 9 marks)}};
+    
+    \node[anchor=south] at (box.north) {\textbf{Q4}};
+
+    \draw [line width=1pt, black]
+        ($(current page.south west) + (1.5cm, 1.6cm)$) -- ($(box.south west) + (0,0)$);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 5 %%%%%%%%
+
+\begin{enumerate}[resume, font = \bfseries]
+\item 
+    At the beginning of 2024, the adult population of a town is 35,000. \\
+    A model predicts that the adult population will shrink by 2.5\% each year.
+    \begin{enumerate}
+        \item Show that the predicted adult population at the beginning of 2026 is approximately 33,272. 
+        \begin{flushright} {\textbf{(1)}} \end{flushright}
+        The model predicts that after $n$ years, the adult population will first fall below 28,000. \\ 
+        \item Show that $n > \frac{\log{0.8}}{\log{0.975}}$
+        \begin{flushright} {\textbf{(3)}} \end{flushright}
+        \item Hence find the first year for which the year began with an adult population below 28,000.
+        \begin{flushright} {\textbf{(1)}} \end{flushright}
+        Every adult member of the population is modelled to vote in local elections once per year. \\
+        \item Calculate the total number of votes cast from the beginning of 2024 to the end of 2030.
+        \begin{flushright} {\textbf{(4)}} \end{flushright}
+    \end{enumerate}
+\end{enumerate}
+\fillwithlines{24\linefillheight}
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 5 %%%%%%%%
+
+%%%%%%%% Blank lined page %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank lined page %%%%%%%%
+
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+
+    \node[anchor=south east, draw, minimum width=0.7cm, minimum height=1cm, 
+          rounded corners=2pt, outer sep=0pt, line width=0.3pt] 
+          (box) at ($(current page.south east) + (-2cm,1.5cm)$) {};
+    
+    \node[anchor=east] at ($(box.west) + (-0.3cm, -0.3cm)$) {\textbf{(Total 9 marks)}};
+    
+    \node[anchor=south] at (box.north) {\textbf{Q5}};
+
+    \draw [line width=1pt, black]
+        ($(current page.south west) + (1.5cm, 1.6cm)$) -- ($(box.south west) + (0,0)$);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+
+%%%%%%%%%%%%%%%%%%%%%%%%% Question 6 %%%%%%%%%
+
+\begin{enumerate}[resume, font = \bfseries]
+\item 
+    The circle, $C_1$, is given by the equation 
+    \[ x^2 + 12x + y^2 - 4y = k \]
+    \begin{enumerate}
+        \item By using algebra: 
+            \begin{enumerate}
+                \item Explain why $k$ has to be greater than $-40$.
+                \item Find the coordinates of the centre of $C_1$.
+                \begin{flushright} {\textbf{(4)}} \end{flushright}
+            \end{enumerate}
+        The circle $C_2$ has equation 
+        \[ x^2 + y^2 = 25 \]
+        \item Given that $k$ in part (a) is given as $k = -39$, find the distance between the centres of circles $C_1$ and $C_2$ and hence explain why the two circles never touch.
+        \begin{flushright} {\textbf{(3)}} \end{flushright}
+        The line $l$ passes through the centres of $C_1$ and $C_2$. \\
+        \item Find the coordinates of the points of intersections of $l$ and $C_2$, giving your answers in exact form.
+        \begin{flushright} {\textbf{(4)}} \end{flushright}
+    \end{enumerate}
+\end{enumerate}
+\fillwithlines{23\linefillheight}
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 6 %%%%%%%%
+
+%%%%%%%% Blank lined page %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+% Blank lined page%
+
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+
+    \node[anchor=south east, draw, minimum width=0.7cm, minimum height=1cm, 
+          rounded corners=2pt, outer sep=0pt, line width=0.3pt] 
+          (box) at ($(current page.south east) + (-2cm,1.5cm)$) {};
+    
+    \node[anchor=east] at ($(box.west) + (-0.3cm, -0.3cm)$) {\textbf{(Total 11 marks)}};
+    
+    \node[anchor=south] at (box.north) {\textbf{Q6}};
+
+    \draw [line width=1pt, black]
+        ($(current page.south west) + (1.5cm, 1.6cm)$) -- ($(box.south west) + (0,0)$);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+
+%%%%%%%%%%%%%%%%%%%%%%%%% Question 7 %%%%%%%%%
+
+\begin{enumerate}[resume, font = \bfseries]
+\item 
+    \begin{enumerate}
+        \item By way of a single counter-example, show that the claim ``if $x$ and $y$ are irrational, then so is $xy$'' is false.
+        \begin{flushright} {\textbf{(1)}} \end{flushright}
+    
+        The \textit{arithmetic mean} of two numbers $x, y$ is defined as $\frac{x+y}{2}$.  \\
+        The \textit{geometric mean} of two numbers $x, y$ is defined as $\sqrt{xy}$. \\
+    
+        \item Prove for all positive integers $x,y$ that their arithmetic mean is greater than or equal to their geometric mean.
+        \begin{flushright} {\textbf{(3)}} \end{flushright}
+    \end{enumerate}
+\end{enumerate}
+\fillwithlines{28\linefillheight}
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 7 %%%%%%%%
+
+%%%%%%%% Blank lined page %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank lined page %%%%%%%%
+
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+
+    \node[anchor=south east, draw, minimum width=0.7cm, minimum height=1cm, 
+          rounded corners=2pt, outer sep=0pt, line width=0.3pt] 
+          (box) at ($(current page.south east) + (-2cm,1.5cm)$) {};
+    
+    \node[anchor=east] at ($(box.west) + (-0.3cm, -0.3cm)$) {\textbf{(Total 7 marks)}};
+    
+    \node[anchor=south] at (box.north) {\textbf{Q7}};
+
+    \draw [line width=1pt, black]
+        ($(current page.south west) + (1.5cm, 1.6cm)$) -- ($(box.south west) + (0,0)$);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{Leave blank}[0.3cm]
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 8 %%%%%%%%
+
+\begin{enumerate}[resume, font = \bfseries]
+\item
+    \begin{enumerate}
+        \item Find all values for $\theta$ in the range $\frac{\pi}{4} \leq \theta \leq 3\pi$ such that 
+        \[ 2 \sin \left( \theta - \frac{\pi}{6} \right) = \sqrt{3} \]
+        \begin{flushright} {\textbf{(4)}} \end{flushright}
+        \item Prove the following identity 
+        \[ \cos^2 \theta (\tan^2 \theta + 1 ) \equiv 1 \]
+        \begin{flushright} {\textbf{(4)}} \end{flushright}
+    \end{enumerate}
+\end{enumerate}
+\fillwithlines{30\linefillheight}
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 8 %%%%%%%%
+
+%%%%%%%% Blank lined page %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank lined page %%%%%%%%
+
+%%%%%%%% Blank lined page %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank lined page %%%%%%%%
+
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+
+    \node[anchor=south east, draw, minimum width=0.7cm, minimum height=1cm, 
+          rounded corners=2pt, outer sep=0pt, line width=0.3pt] 
+          (box) at ($(current page.south east) + (-2cm,1.5cm)$) {};
+    
+    \node[anchor=east] at ($(box.west) + (-0.3cm, -0.3cm)$) {\textbf{(Total 8 marks)}};
+    
+    \node[anchor=south] at (box.north) {\textbf{Q8}};
+
+    \draw [line width=1pt, black]
+        ($(current page.south west) + (1.5cm, 1.6cm)$) -- ($(box.south west) + (0,0)$);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{36\linefillheight}
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{Leave blank}[0.3cm]
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 9 %%%%%%%%
+
+\begin{enumerate}[resume, font = \bfseries]
+\item
+    \begin{figure}[h] % 'h' for 'here'
+        \centering % Centers the image
+        \includegraphics[width=0.6\textwidth]{Q9 Graph.png} % Adjusts the width to 80% of the text width
+        \caption{} % Optional caption
+        \label{fig:q3graph} % Optional label for referencing
+    \end{figure}
+    As part of a manufacturing process, a flat component is to be cut from sheet titanium. \\
+    The shape of the component is modelled as the total shaded region in figure 2, that is,  the area bounded between the curves $C_1$ and $C_2$ with the quadrilateral $AQBP$ removed.
+    \begin{itemize}
+        \item $C_1$ is given by the equation $y = x^2 - 6x + 10$.
+        \item $C_2$ is given by the equation $y = x(6-x)$.
+        \item The coordinates $A$ and $B$ are the intersections of $C_1$ with $C_2$.
+        \item The points $P$ and $Q$ are the turning points of curves $C_1$ and $C_2$ respectively.
+    \newline
+    \end{itemize}
+    Find the area of the component.
+    \begin{flushright} {\textbf{(10)}} \end{flushright}
+\end{enumerate}
+\fillwithlines{12\linefillheight}
+
+%%%%%%%%%%%%%%%%%%%%%%%% Question 9 %%%%%%%%
+
+%%%%%%%% Blank lined page %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank lined page %%%%%%%%
+
+%%%%%%%% Blank lined page %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,
+        ]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{37\linefillheight}
+%%%%%%%% Blank lined page %%%%%%%%
+
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+\newpage
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=1pt, rounded corners=7pt,]
+        ($ (current page.north west) + (1.5cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+\end{tikzpicture}
+\begin{tikzpicture}[overlay,remember picture]
+    \draw [line width=0.3pt, rounded corners=7pt,]
+        ($ (current page.north west) + (18.9cm,-1cm) $)
+        rectangle
+        ($ (current page.south east) + (-1cm,1cm) $);
+
+    \node[anchor=south east, draw, minimum width=0.7cm, minimum height=1cm, 
+          rounded corners=2pt, outer sep=0pt, line width=0.3pt] 
+          (box) at ($(current page.south east) + (-2cm,1.5cm)$) {};
+    
+    \node[anchor=east] at ($(box.west) + (-0.3cm, -0.3cm)$) {\textbf{(Total 10 marks)}};
+    
+    \node[anchor=south] at (box.north) {\textbf{Q9}};
+
+    \draw [line width=1pt, black]
+        ($(current page.south west) + (1.5cm, 1.6cm)$) -- ($(box.south west) + (0,0)$);
+\end{tikzpicture}
+\marginnote{leave blank}[0.3cm]
+\fillwithlines{36\linefillheight}
+%%%%%%%% Blank page with Total Marks box at bottom %%%%%%%%
+
+\end{document}
