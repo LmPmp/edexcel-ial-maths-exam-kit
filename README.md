@@ -27,8 +27,4 @@ The template uses the `exam` document class and packages from a standard TeX Liv
 - Replace question text, values, diagrams, and mark totals while retaining the layout commands you want.
 - Keep qualification and unit boundaries explicit. For example, do not add geometric sequences or the binomial theorem to an IAL P1 paper unless the current specification expressly places them there.
 - Check that question marks sum to the stated total and that every question has a complete, independently verified solution.
-- Use the AI workflow in [`docs/AI-MOCK-EXAM-PIPELINE.md`](docs/AI-MOCK-EXAM-PIPELINE.md) when generating new questions.
-
-## Reuse and attribution
-
-This repository does not currently grant a reuse licence. Unless a licence is added, copyright remains with the author; public visibility on GitHub does not by itself grant permission to redistribute or adapt the files. The qualification names and marks belong to their respective owners.
+- Use the AI workflow in [`docs/AI-MOCK-EXAM-PIPELINE.md`](docs/AI-MOCK-EXAM-PIPELINE.md) when generating new questions generatively.
