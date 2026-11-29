@@ -1,6 +1,6 @@
 # Example Papers
 
-These are original mock papers and working files written for teaching. They are included as examples of question design and of how the LaTeX layout can be used across different IAL units. The source files and diagrams are kept in separate folders so each paper can be compiled from its own directory.
+These are original mock papers and working files written for teaching. They are included as examples of question design and of how the LaTeX layout can be used across different IAL units. The source files and diagrams are kept in separate folders so each paper can be compiled from its own directory. These questions were fully human-generated and no AI was used in the creation of these materials.
 
 | Folder | Contents |
 | --- | --- |
